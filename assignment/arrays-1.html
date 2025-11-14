@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Arrays Assignment 1</title>
+</head>
+<body>
+    
+let fruits = [];
+fruits.push("apple", "banana", "pear", "strawberry");
+console.log("Fruits array after push:", fruits);
+
+let fruitsString = fruits.join(",");
+console.log("Fruits array joined:", fruitsString);
+
+let someFruits = fruits.slice(1, 5);
+console.log("someFruits array after slice:", someFruits);
+
+someFruits.splice(1, 1);
+console.log("someFruits array after splice:", someFruits);
+
+console.log("Final someFruits array:", someFruits);
+
+let moreFruits = ["papaya", "guava", "jackfruit"];
+fruits = fruits.concat(moreFruits);
+console.log("Fruits array after concat:", fruits);
+
+let papayaIndex = fruits.indexOf("papaya");
+console.log("Index of 'papaya':", papayaIndex);
+</body>
+</html>

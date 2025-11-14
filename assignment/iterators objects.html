@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iterators Objects</title>
+</head>
+<body>
+    <script>
+       function Person(name, age) {
+            this.name = name;
+            this.age = age;
+
+            this[symbol.iterator] = function* () {
+                yield this.name;
+                yield this.age;
+            };
+        }
+
+        const person1 = new Person("Mike", 42);
+        const person2 = new Person("Eddie", 30);
+        const peopleArray = [person1, person2];
+
+        console.log("--- Iterating through the array of person objects ---");
+
+        for (const person of peopleArray) {
+            const [name, age] = person;
+            console.log(`Name: ${name}, Age: ${age}`);
+        }
+
+        console.log("--- Verification of single Person object iteration ---");
+        for (const value of person1){
+            console.log(value);
+        }
+
+    </script>
+</body>
+</html>

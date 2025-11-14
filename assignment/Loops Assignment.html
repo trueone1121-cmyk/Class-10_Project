@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JavaScript Loop Assignment</title>
+    </head>
+    <body>
+        <script>
+            // 1. For Loop to print 1 to 10, skipping the number 5
+            for (let i = 1; i <= 10; i++) {
+                if (i === 5) {
+                    continue;
+                }
+                console.log(i);
+            }
+            // 2. While Loop to print even numbers, breaking at 8
+            let num = 2;
+            while (num <= 10) {
+                if (num === 8) {
+                    break;
+                }
+                console.log(num);
+                num += 2;
+            }            
+            // 3. For Loop to iterate over an array and skip empty strings
+            const string = ["Chevy", "", "Dodge", "Ford", ""];
+            for (let i = 0; i < strings.length; i++);{
+                if (strings[i] === "") {
+                    'continue';
+                }
+                console.log(strings[i]);
+            } 
+        </script>    
+    </body>
+</html>

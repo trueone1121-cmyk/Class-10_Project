@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Declare the numbers array
+        const numbers = [1, 2, 3, 4, 5, 6];
+
+        // Use forEach to print each number
+        console.log("Original numbers:");
+        numbers.forEach(number => {
+            console.log(number);
+        });
+
+        // Use map to create a new array of squared numbers
+        const squares = numbers.map(number => {
+            return number * number;
+        });
+        console.log("Squares of numbers:", squares);
+
+        // Use filter to create and array of even numbers
+        const evenNumbers = number.filter(number => {
+            return number % 2 === 0;
+        });
+        conslole.log("Even numbers:", evenNumbers);
+
+        // Use reduce to claculate the sum of the numbers
+        const sum = numbers.reduce((accumulator, currentValue) => {
+            return accumulator + currentValue;
+        }, 0);
+        console.log("Sum of numbers:", sum);
+
+        // Verify the sum
+        console.log(sum);
+
+    </script>
+</body>
+</html>
